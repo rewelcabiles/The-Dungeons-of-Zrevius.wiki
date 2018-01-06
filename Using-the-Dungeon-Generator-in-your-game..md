@@ -1,7 +1,7 @@
 
 #### Using the Dungeon Generator, and how it works.
 
-While an actual game is still somewhat missing. For the most part, the foundation of the dungeon generator is finished, the only thing left to do is add more item variety to populate the dungeon with, and names and descriptors for them as well! Also, while probably not the most polished thing in the world, it works well enough.
+While an actual game is still somewhat missing. For the most part, the foundation of the dungeon generator is finished, the only thing left to do is add more item variety to populate the dungeon with, and names and descriptors for them as well! Also, while probably not the most polished thing in the world, it works well enough. But I definitely won't recommend using it for anything too serious at this point in the development. This guide is just for for the sake of documentation, and if anyone wants to demo it :3
 
 Be forewarned, the whole thing is built as an [Entity Component System](https://en.wikipedia.org/wiki/Entity%E2%80%93component%E2%80%93system) so if you're unfamilliar with how that works, try and learn! or not.
 
